@@ -1,0 +1,20 @@
+{
+  "name": "devfactory",
+  "version": "1.0.0",
+  "description": "**Version:** 2.0 (Agent OS 2.0 Enhanced) **Location:** `~/.claude/plugins/devFactory/`",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0",
+    "@octokit/rest": "^22.0.1",
+    "@slack/web-api": "^7.12.0"
+  }
+}
